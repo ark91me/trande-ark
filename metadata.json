@@ -1,0 +1,6 @@
+{
+  "name": "Colour Trading",
+  "description": "An elegant, fast-paced colour and number prediction prediction app featuring automated live rounds, real-time balances, interactive charts, and trend statistics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
